@@ -1,0 +1,4 @@
+rgbw_test
+*.o
+*.log
+core
